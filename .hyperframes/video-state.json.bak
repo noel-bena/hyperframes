@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "historyId": "06b99bb4-4112-4798-9c4c-045a88431161",
+  "currentRevision": "e4a95b61-9387-4491-b6fc-f2479d8340d0",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "7aceedd0bf70429a92b51b3574c17287dd1fad5cf5f820bf4bf2807ba6f44fd8",
+      "content": "C:\\Users\\NOEL\\.cache\\hyperframes\\history\\06b99bb4-4112-4798-9c4c-045a88431161\\blobs\\7a\\7aceedd0bf70429a92b51b3574c17287dd1fad5cf5f820bf4bf2807ba6f44fd8"
+    },
+    "CLAUDE.md": {
+      "hash": "90a2f8510f7b1bd050abdcb843fd702e4618d17ee3209b92e0406c9c5330b1bc",
+      "content": "C:\\Users\\NOEL\\.cache\\hyperframes\\history\\06b99bb4-4112-4798-9c4c-045a88431161\\blobs\\90\\90a2f8510f7b1bd050abdcb843fd702e4618d17ee3209b92e0406c9c5330b1bc"
+    },
+    "hyperframes.json": {
+      "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+      "content": "C:\\Users\\NOEL\\.cache\\hyperframes\\history\\06b99bb4-4112-4798-9c4c-045a88431161\\blobs\\53\\53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
+    },
+    "index.html": {
+      "hash": "2634315c9baf634f6ecb5e8d200a64645294c71918ed5f4d38bf56c1f50e4436",
+      "content": "C:\\Users\\NOEL\\.cache\\hyperframes\\history\\06b99bb4-4112-4798-9c4c-045a88431161\\blobs\\26\\2634315c9baf634f6ecb5e8d200a64645294c71918ed5f4d38bf56c1f50e4436"
+    },
+    "meta.json": {
+      "hash": "4966380065caaba14ff286415fb452503d80edbb4024e762afe2295b33655ae4",
+      "content": "C:\\Users\\NOEL\\.cache\\hyperframes\\history\\06b99bb4-4112-4798-9c4c-045a88431161\\blobs\\49\\4966380065caaba14ff286415fb452503d80edbb4024e762afe2295b33655ae4"
+    },
+    "package.json": {
+      "hash": "30bb937be33e8528f75d36943edc4c3f1318ce68416a210e0ed3cd8d5f21521f",
+      "content": "C:\\Users\\NOEL\\.cache\\hyperframes\\history\\06b99bb4-4112-4798-9c4c-045a88431161\\blobs\\30\\30bb937be33e8528f75d36943edc4c3f1318ce68416a210e0ed3cd8d5f21521f"
+    }
+  },
+  "revisions": {
+    "c58cdab2-12a4-45e9-828f-10bb98450248": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "title",
+          "hfId": "hf-v7pl",
+          "selector": "#title",
+          "name": "Title"
+        }
+      ],
+      "label": "Move layer",
+      "startedAt": 1797939286464,
+      "endedAt": 1797939286464,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\NOEL\\.cache\\hyperframes\\history\\06b99bb4-4112-4798-9c4c-045a88431161\\blobs\\bb\\bb26a8f483c4b8ed34f95e1a3fd8bd97e06440351dcb1c24c71d2abdbb1a1d15",
+          "after": "C:\\Users\\NOEL\\.cache\\hyperframes\\history\\06b99bb4-4112-4798-9c4c-045a88431161\\blobs\\b1\\b1f5744bfba5de02d2bb749a06216f0ef0661e69d919184b8582e8ebfc7eda55"
+        }
+      }
+    },
+    "a79f6101-b932-4aaa-9d1d-462142b7357a": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "title",
+          "hfId": "hf-v7pl",
+          "selector": "#title",
+          "name": "Title"
+        }
+      ],
+      "label": "Undid: Move layer",
+      "startedAt": 1797939286833,
+      "endedAt": 1797939286866,
+      "undoes": "c58cdab2-12a4-45e9-828f-10bb98450248",
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\NOEL\\.cache\\hyperframes\\history\\06b99bb4-4112-4798-9c4c-045a88431161\\blobs\\b1\\b1f5744bfba5de02d2bb749a06216f0ef0661e69d919184b8582e8ebfc7eda55",
+          "after": "C:\\Users\\NOEL\\.cache\\hyperframes\\history\\06b99bb4-4112-4798-9c4c-045a88431161\\blobs\\bb\\bb26a8f483c4b8ed34f95e1a3fd8bd97e06440351dcb1c24c71d2abdbb1a1d15"
+        }
+      }
+    },
+    "48d77c67-66dd-4e4d-a40f-291a9b085888": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "targets": [
+        {
+          "file": "index.html",
+          "id": "title",
+          "hfId": "hf-v7pl",
+          "selector": "#title",
+          "name": "Title"
+        }
+      ],
+      "label": "Redid: Move layer",
+      "startedAt": 1797939748975,
+      "endedAt": 1797939749005,
+      "undoes": "a79f6101-b932-4aaa-9d1d-462142b7357a",
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\NOEL\\.cache\\hyperframes\\history\\06b99bb4-4112-4798-9c4c-045a88431161\\blobs\\bb\\bb26a8f483c4b8ed34f95e1a3fd8bd97e06440351dcb1c24c71d2abdbb1a1d15",
+          "after": "C:\\Users\\NOEL\\.cache\\hyperframes\\history\\06b99bb4-4112-4798-9c4c-045a88431161\\blobs\\b1\\b1f5744bfba5de02d2bb749a06216f0ef0661e69d919184b8582e8ebfc7eda55"
+        }
+      }
+    },
+    "435a1ca8-1a5b-40d8-8a3c-68f3222e981b": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "label": "Hide track 1",
+      "startedAt": 1797939761944,
+      "endedAt": 1797939761944,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\NOEL\\.cache\\hyperframes\\history\\06b99bb4-4112-4798-9c4c-045a88431161\\blobs\\b1\\b1f5744bfba5de02d2bb749a06216f0ef0661e69d919184b8582e8ebfc7eda55",
+          "after": "C:\\Users\\NOEL\\.cache\\hyperframes\\history\\06b99bb4-4112-4798-9c4c-045a88431161\\blobs\\26\\2634315c9baf634f6ecb5e8d200a64645294c71918ed5f4d38bf56c1f50e4436"
+        }
+      }
+    },
+    "bf593a17-20e1-4972-a2eb-1e23bdc17034": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "label": "Show track 1",
+      "startedAt": 1797939762313,
+      "endedAt": 1797939762313,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\NOEL\\.cache\\hyperframes\\history\\06b99bb4-4112-4798-9c4c-045a88431161\\blobs\\26\\2634315c9baf634f6ecb5e8d200a64645294c71918ed5f4d38bf56c1f50e4436",
+          "after": "C:\\Users\\NOEL\\.cache\\hyperframes\\history\\06b99bb4-4112-4798-9c4c-045a88431161\\blobs\\b1\\b1f5744bfba5de02d2bb749a06216f0ef0661e69d919184b8582e8ebfc7eda55"
+        }
+      }
+    },
+    "e4a95b61-9387-4491-b6fc-f2479d8340d0": {
+      "actor": {
+        "kind": "person",
+        "name": "You"
+      },
+      "label": "Hide track 1",
+      "startedAt": 1797939762710,
+      "endedAt": 1797939762710,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\NOEL\\.cache\\hyperframes\\history\\06b99bb4-4112-4798-9c4c-045a88431161\\blobs\\b1\\b1f5744bfba5de02d2bb749a06216f0ef0661e69d919184b8582e8ebfc7eda55",
+          "after": "C:\\Users\\NOEL\\.cache\\hyperframes\\history\\06b99bb4-4112-4798-9c4c-045a88431161\\blobs\\26\\2634315c9baf634f6ecb5e8d200a64645294c71918ed5f4d38bf56c1f50e4436"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  }
+}
