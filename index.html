@@ -1,54 +1,56 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=1920, height=1080">
-    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
-    <style>
-      /* Placeholders: replace all three with the film's own palette and display face. */
-      :root {
-        --ground: #000;
-        --ink: #ffffff;
-        --font-display: sans-serif;
-      }
-      * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-      }
-      html,
-      body {
-        margin: 0;
-        width: 1920px;
-        height: 1080px;
-        overflow: hidden;
-        background: var(--ground);
-      }
-      #root {
-        width: 100%;
-        height: 100%;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        font-family: var(--font-display);
-      }
-      #title {
-        color: var(--ink);
-        font-size: 72px;
-        font-weight: 600;
-        letter-spacing: -0.03em;
-      }
-    </style>
-  </head>
-  <body>
-    <div data-hf-id="hf-199x" id="root" data-composition-id="main" data-start="0" data-duration="10" data-width="1920" data-height="1080">
-      <h1 data-hf-studio-original-inline-translate="" style="translate: 8.244px 8.244px" data-hf-id="hf-v7pl" id="title" class="clip" data-start="0" data-duration="10" data-track-index="0" data-hidden="">Title</h1>
-    </div>
-    <script>
-      const tl = gsap.timeline({ paused: true });
-      // Example: tl.fromTo("#title", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power4.out" }, 0);
-      window.__timelines["main"] = tl;
-      tl.seek(0);
-    </script>
-  </body>
-</html>
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=1920,height=1080">
+<title>How AI Agents Actually Work</title>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0D1B2A;--panel:#1B263B;--line:#415A77;--yellow:#FFC300;--white:#E0E1DD;--muted:#A8B6C8;--cyan:#2EC4B6}
+*{box-sizing:border-box;margin:0;padding:0}html,body{width:1920px;height:1080px;overflow:hidden;background:var(--bg);color:var(--white);font-family:"Space Grotesk",sans-serif}
+#root{position:relative;width:1920px;height:1080px;overflow:hidden}
+.scene{position:absolute;inset:0;padding:78px 112px 70px;background:radial-gradient(ellipse at 78% 45%,rgba(65,90,119,.3),transparent 48%),linear-gradient(135deg,#0D1B2A,#101F32);overflow:hidden;clip-path:inset(0 0 0 0)}
+.scene:before{content:"";position:absolute;inset:34px;border:1px solid rgba(168,182,200,.13);pointer-events:none}
+.scene-content{position:relative;z-index:1;width:100%;height:100%;display:flex;flex-direction:column;gap:34px}
+.topline,.footer{display:flex;justify-content:space-between;color:var(--muted);font:600 17px "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase}
+.footer{margin-top:auto;font-size:15px;color:#8193A9}
+.eyebrow{color:var(--yellow);font:600 18px "IBM Plex Mono",monospace;letter-spacing:.16em;text-transform:uppercase}
+h1{font-size:112px;line-height:.98;letter-spacing:-.065em;color:white;font-weight:700}h2{font-size:82px;line-height:1;letter-spacing:-.06em;color:white}
+.accent{color:var(--yellow)}.cyan{color:var(--cyan)}.lead{font-size:30px;line-height:1.35;color:var(--muted);max-width:780px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center;flex:1}
+.panel{background:rgba(27,38,59,.9);border:1px solid rgba(168,182,200,.25);border-radius:18px;padding:40px}
+.tag{display:inline-flex;align-items:center;gap:12px;border:1px solid rgba(255,195,0,.5);border-radius:30px;padding:14px 20px;color:var(--yellow);font:600 16px "IBM Plex Mono",monospace;width:max-content}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--yellow);display:inline-block;box-shadow:0 0 18px rgba(255,195,0,.6)}
+.orbit{width:530px;height:530px;border:1px solid rgba(168,182,200,.25);border-radius:50%;margin:auto;display:grid;place-items:center;position:relative}
+.orbit:before{content:"";position:absolute;inset:65px;border:1px dashed var(--line);border-radius:50%}
+.core{width:210px;height:210px;border-radius:34px;background:linear-gradient(145deg,#263B57,#14213D);border:1px solid var(--yellow);display:grid;place-items:center;color:white;font-size:34px;font-weight:700;box-shadow:0 0 90px rgba(255,195,0,.13)}
+.node{position:absolute;padding:15px 20px;background:var(--panel);border:1px solid var(--line);border-radius:12px;font:600 16px "IBM Plex Mono",monospace}.n1{top:15px}.n2{right:-10px;top:245px}.n3{bottom:15px}
+.list{display:flex;flex-direction:column;gap:18px}.item{padding:22px 26px;background:rgba(27,38,59,.9);border:1px solid rgba(168,182,200,.2);border-radius:14px;display:flex;align-items:center;gap:22px;font-size:26px;font-weight:600}.num{color:var(--yellow);font:600 20px "IBM Plex Mono",monospace}
+.code{font:500 22px/1.8 "IBM Plex Mono",monospace;color:#BFD0E2}.code b{color:var(--yellow)}
+.loop{width:500px;height:500px;border:2px dashed rgba(46,196,182,.65);border-radius:50%;margin:auto;display:grid;place-items:center;position:relative}
+.loop .core{border-color:var(--cyan);background:#18364A;font-size:30px}.loop .node{font-size:17px}.l1{top:-14px}.l2{right:-20px;top:220px}.l3{bottom:-14px}.l4{left:-28px;top:220px}
+.result{border:1px solid rgba(255,195,0,.5);background:rgba(255,195,0,.06);border-radius:18px;padding:34px}.result strong{color:var(--yellow);font:600 16px "IBM Plex Mono",monospace;letter-spacing:.12em}.result p{font-size:36px;color:white;margin-top:16px;font-weight:600}
+.final{justify-content:center}.final h1{font-size:118px;max-width:1500px}.finalrow{display:flex;justify-content:space-between;align-items:center;margin-top:55px}.stamp{border:1px solid rgba(255,195,0,.6);border-radius:12px;padding:22px 28px;color:var(--yellow);font:600 19px "IBM Plex Mono",monospace}
+</style></head>
+<body><main id="root" data-composition-id="main" data-start="0" data-duration="64" data-width="1920" data-height="1080">
+<section id="s1" class="scene clip" data-start="0" data-duration="10" data-track-index="0"><div class="scene-content"><div class="topline"><span>FIELD NOTES / AI SYSTEMS</span><span>01 — THE DIFFERENCE</span></div><div class="grid"><div style="display:flex;flex-direction:column;gap:32px"><div class="eyebrow" id="a1">BEYOND THE CHATBOT</div><h1 id="t1">An AI that<br><span class="accent">takes action.</span></h1><p class="lead" id="p1">A chatbot answers your question. An agent can take the next step.</p><div class="tag" id="g1"><span class="dot"></span> HOW AGENTS WORK</div></div><div class="orbit" id="o1"><div class="core">AGENT</div><div class="node n1">THINK</div><div class="node n2">ACT</div><div class="node n3">LEARN</div></div></div><div class="footer"><span>MODEL + TOOLS + FEEDBACK</span><span>01 / 07</span></div></div></section>
+<section id="s2" class="scene clip" data-start="8.5" data-duration="10" data-track-index="1" style="z-index:2"><div class="scene-content"><div class="topline"><span>01 / START WITH INTENT</span><span>02 — THE GOAL</span></div><div class="grid"><div style="display:flex;flex-direction:column;gap:30px"><div class="eyebrow" id="a2">STEP ONE</div><h2 id="t2">Give it a<br><span class="accent">clear goal.</span></h2><p class="lead" id="p2">The agent needs to understand what “done” should look like.</p></div><div class="panel" id="c2"><div class="eyebrow">USER REQUEST / 001</div><p style="font-size:48px;line-height:1.18;color:white;margin:28px 0">“Research this topic and prepare a short report.”</p><div style="height:2px;background:var(--yellow)"></div><p class="code" style="margin-top:24px">● OBJECTIVE RECEIVED<br>STATUS: READY</p></div></div><div class="footer"><span>INPUT → INTENDED OUTCOME</span><span>02 / 07</span></div></div></section>
+<section id="s3" class="scene clip" data-start="17" data-duration="10" data-track-index="2" style="z-index:3"><div class="scene-content"><div class="topline"><span>02 / BREAK IT DOWN</span><span>03 — THE PLAN</span></div><div class="grid"><div style="display:flex;flex-direction:column;gap:30px"><div class="eyebrow" id="a3">STEP TWO</div><h2 id="t3">Think in<br><span class="accent">steps.</span></h2><p class="lead" id="p3">The model turns one big objective into smaller, manageable actions.</p></div><div class="list" id="list3"><div class="item"><span class="num">01</span> Find useful sources</div><div class="item"><span class="num">02</span> Compare key points</div><div class="item"><span class="num">03</span> Prepare the report</div><div class="panel code">GOAL → PLAN → NEXT ACTION</div></div></div><div class="footer"><span>BREAK THE TASK DOWN</span><span>03 / 07</span></div></div></section>
+<section id="s4" class="scene clip" data-start="25.5" data-duration="10" data-track-index="3" style="z-index:4"><div class="scene-content"><div class="topline"><span>03 / CONNECT TO THE WORLD</span><span>04 — THE TOOLS</span></div><div class="grid"><div style="display:flex;flex-direction:column;gap:30px"><div class="eyebrow" id="a4">STEP THREE</div><h2 id="t4">Use the<br><span class="accent">right tools.</span></h2><p class="lead" id="p4">The model can call external tools when thinking alone is not enough.</p><div class="tag">● TOOL CALL</div></div><div class="list" id="list4"><div class="item"><span class="num">⌕</span><div>Search <small style="display:block;color:var(--muted);font:500 16px 'IBM Plex Mono'">Find current information</small></div></div><div class="item"><span class="num">∑</span><div>Calculator <small style="display:block;color:var(--muted);font:500 16px 'IBM Plex Mono'">Compute and verify values</small></div></div><div class="item"><span class="num">↗</span><div>Connected app <small style="display:block;color:var(--muted);font:500 16px 'IBM Plex Mono'">Read or update permitted data</small></div></div><div class="panel code">tool: <b>web_search</b><br>query: "latest findings"<br>limit: 5</div></div></div><div class="footer"><span>MODEL → TOOL → RESULT</span><span>04 / 07</span></div></div></section>
+<section id="s5" class="scene clip" data-start="34" data-duration="10" data-track-index="4" style="z-index:5"><div class="scene-content"><div class="topline"><span>04 / CHECK THE RESULT</span><span>05 — THE FEEDBACK LOOP</span></div><div class="grid"><div style="display:flex;flex-direction:column;gap:30px"><div class="eyebrow" id="a5">STEP FOUR</div><h2 id="t5">Observe.<br><span class="cyan">Adjust.</span></h2><p class="lead" id="p5">A tool returns information. The agent uses it to decide what should happen next.</p><div class="panel"><h3 style="font-size:32px;color:white">Did that work?</h3><p class="lead" style="font-size:23px;margin-top:12px">If yes, move forward. If not, refine the plan or try another permitted action.</p></div></div><div class="loop" id="loop5"><div class="core">AGENT<br>LOOP</div><div class="node l1">PLAN</div><div class="node l2">ACT</div><div class="node l3">OBSERVE</div><div class="node l4">ADJUST</div></div></div><div class="footer"><span>PLAN → ACT → OBSERVE → ADJUST</span><span>05 / 07</span></div></div></section>
+<section id="s6" class="scene clip" data-start="42.5" data-duration="10" data-track-index="5" style="z-index:6"><div class="scene-content"><div class="topline"><span>05 / COMPLETE THE OBJECTIVE</span><span>06 — THE RESULT</span></div><div class="grid"><div style="display:flex;flex-direction:column;gap:30px"><div class="eyebrow" id="a6">STEP FIVE</div><h2 id="t6">Repeat until<br><span class="accent">it’s done.</span></h2><p class="lead" id="p6">The agent keeps working through the plan until it reaches the goal — or needs your help.</p></div><div style="display:flex;flex-direction:column;gap:24px"><div class="panel code" id="c6">✓ Sources gathered<br><br>✓ Key points checked<br><br>✓ Report prepared</div><div class="result" id="r6"><strong>OBJECTIVE REACHED</strong><p>A useful result, not just another reply.</p></div></div></div><div class="footer"><span>STOP WHEN THE GOAL IS MET</span><span>06 / 07</span></div></div></section>
+<section id="s7" class="scene clip" data-start="51" data-duration="13" data-track-index="6" style="z-index:7"><div class="scene-content final"><div class="topline"><span>THE BIG IDEA</span><span>07 — IN ONE SENTENCE</span></div><div class="eyebrow" id="a7">MORE THAN A MODEL</div><h1 id="t7">An AI agent<br>doesn’t just <span class="accent">answer.</span></h1><div class="finalrow"><p class="lead" id="p7">It combines a model, instructions, tools, and feedback to move a task toward completion.</p><div class="stamp" id="st7">It takes action. <span class="cyan">●</span></div></div><div class="footer"><span>MODEL / INSTRUCTIONS / TOOLS / FEEDBACK</span><span>END</span></div></div></section>
+</main>
+<script>
+window.__timelines=window.__timelines||{};const tl=gsap.timeline({paused:true});
+tl.from("#s1",{clipPath:"inset(0 0 100% 0)",duration:.65,ease:"power3.out"},.15);
+tl.from("#a1",{x:-36,opacity:0,duration:.45,ease:"expo.out"},.35).from("#t1",{y:58,opacity:0,duration:.75,ease:"power4.out"},.48).from("#p1",{x:42,opacity:0,duration:.6,ease:"power2.out"},.78).from("#g1",{scale:.82,opacity:0,duration:.5,ease:"back.out(1.4)"},1.02).from("#o1",{scale:.82,rotation:-12,opacity:0,duration:1,ease:"power3.out"},.48);
+tl.from("#s2",{clipPath:"inset(0 0 0 100%)",duration:.58,ease:"power3.inOut"},8.5).from("#a2",{y:24,opacity:0,duration:.4,ease:"power2.out"},8.72).from("#t2",{x:-55,opacity:0,duration:.65,ease:"expo.out"},8.86).from("#p2",{y:30,opacity:0,duration:.5,ease:"sine.out"},9.15).from("#c2",{x:70,opacity:0,scale:.96,duration:.75,ease:"back.out(1.15)"},8.9);
+tl.from("#s3",{clipPath:"inset(0 100% 0 0)",duration:.55,ease:"power4.inOut"},17).from("#a3",{x:28,opacity:0,duration:.38,ease:"expo.out"},17.2).from("#t3",{y:48,opacity:0,duration:.62,ease:"power3.out"},17.34).from("#p3",{x:-28,opacity:0,duration:.55,ease:"sine.out"},17.6).from("#list3 .item",{x:35,opacity:0,duration:.45,stagger:.13,ease:"back.out(1.2)"},17.5);
+tl.from("#s4",{clipPath:"inset(0 0 100% 0)",duration:.55,ease:"power3.inOut"},25.5).from("#a4",{y:22,opacity:0,duration:.38,ease:"power2.out"},25.7).from("#t4",{x:-48,opacity:0,duration:.65,ease:"expo.out"},25.82).from("#p4",{y:28,opacity:0,duration:.52,ease:"sine.out"},26.12).from("#list4 .item",{x:54,opacity:0,duration:.5,stagger:.13,ease:"power3.out"},25.86).from("#list4 .panel",{y:36,opacity:0,duration:.55,ease:"power2.out"},26.5);
+tl.from("#s5",{clipPath:"inset(0 0 0 100%)",duration:.58,ease:"power3.inOut"},34).from("#a5",{x:-24,opacity:0,duration:.4,ease:"expo.out"},34.2).from("#t5",{y:50,opacity:0,duration:.66,ease:"power4.out"},34.34).from("#p5",{x:30,opacity:0,duration:.52,ease:"sine.out"},34.62).from("#loop5",{scale:.78,rotation:-18,opacity:0,duration:.9,ease:"power3.out"},34.38).to("#loop5",{rotation:12,duration:5,ease:"sine.inOut"},35.3);
+tl.from("#s6",{clipPath:"inset(0 100% 0 0)",duration:.56,ease:"power3.inOut"},42.5).from("#a6",{y:22,opacity:0,duration:.38,ease:"power2.out"},42.7).from("#t6",{x:-48,opacity:0,duration:.65,ease:"expo.out"},42.84).from("#p6",{y:30,opacity:0,duration:.52,ease:"sine.out"},43.14).from("#c6",{x:54,opacity:0,duration:.68,ease:"power3.out"},42.88).from("#r6",{y:36,opacity:0,duration:.62,ease:"power2.out"},43.65);
+tl.from("#s7",{clipPath:"inset(0 0 100% 0)",duration:.72,ease:"power3.inOut"},51).from("#a7",{y:20,opacity:0,duration:.42,ease:"sine.out"},51.32).from("#t7",{y:66,opacity:0,duration:.82,ease:"power4.out"},51.5).from("#p7",{x:-40,opacity:0,duration:.62,ease:"power2.out"},52.05).from("#st7",{scale:.86,opacity:0,duration:.58,ease:"back.out(1.35)"},52.28).to("#s7",{opacity:0,duration:.8,ease:"sine.inOut"},63.1);
+window.__timelines["main"]=tl;tl.seek(0);
+</script></body></html>
